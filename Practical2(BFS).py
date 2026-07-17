@@ -2,7 +2,6 @@
 
 from collections import deque
 
-
 # Function to display puzzle state
 def print_state(state):
     for i in range(0, 9, 3):
